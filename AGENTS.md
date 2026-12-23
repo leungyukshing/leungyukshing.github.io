@@ -30,15 +30,13 @@ This is a **Hexo 5.2.0** static personal blog (`leungyukshing.cn` / `https://leu
 ## Deployment & CI/CD
 
 Pushing to the `hexo` branch triggers `.github/workflows/ci.yml`:
-1. Checks out `hexo` (`actions/checkout@v2`)
-2. Sets up **Node.js 14.x** (`actions/setup-node@v1`) — local Node versions may be much newer and incompatible with Hexo 5.2.0 / OpenSSL 3
+1. Checks out `hexo` (`actions/checkout@v4`)
+2. Sets up **Node.js 14.x** (`actions/setup-node@v4`) — local Node versions may be much newer and incompatible with Hexo 5.2.0 / OpenSSL 3
 3. Runs `npm install`
-4. Loads SSH private key from GitHub secret `ACCESS_TOKEN` into `~/.ssh/id_rsa`, scans `github.com` and `e.coding.net`, sets timezone to `America/New_York`
-5. Runs `npx hexo deploy -g`, which generates `public/` and pushes via `hexo-deployer-git` to `master` on:
-   - `git@github.com:leungyukshing/leungyukshing.github.io.git`
-   - `git@e.coding.net:leungyukshing/leungyukshing.git` (mirror for domestic/CN traffic splitting)
+4. Sets timezone to `America/New_York`, configures `~/.git-credentials` with the built-in `GITHUB_TOKEN` (`permissions: contents: write`), and sets git author info
+5. Runs `npx hexo deploy -g`, which builds `public/` and pushes via `hexo-deployer-git` over HTTPS to `master` on `https://github.com/leungyukshing/leungyukshing.github.io.git`
 
-Do **not** run `npx hexo deploy` locally unless the user explicitly asks to deploy manually; pushing to `hexo` handles deployment.
+The legacy Coding.net mirror and SSH deploy key setup have been removed. Do **not** run `npx hexo deploy` locally unless the user explicitly asks to deploy manually; pushing to `hexo` handles deployment. Never force-push to `hexo`.
 
 ## Common Commands
 
