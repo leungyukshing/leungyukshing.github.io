@@ -35,6 +35,7 @@ default_layout: post
 titlecase: false # Transform title into titlecase
 external_link: true # Open external links in new tab
 filename_case: 0
+render_drafts: false
 post_asset_folder: True
 relative_link: false
 future: true
@@ -50,8 +51,9 @@ category_map:
 tag_map:
 
 # Date / Time format
-## Hexo uses Moment.js to parse and display local dates
-## http://momentjs.com/docs/
+## Hexo uses Moment.js to parse and display date
+## You can customize the date format as defined in
+## http://momentjs.com/docs/#/displaying/format/
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 
@@ -90,7 +92,7 @@ algolia:
   apiKey: '20b904c66f55b874f05edea4aca57780'
   adminApiKey: 'ea7459daaa75578f208399851d0b2433'
   indexName: 'blog'
-  chunkSize: 10000
+  chunkSize: 5000
   fields:
     -title
     -slug
@@ -99,13 +101,14 @@ algolia:
 
 
 #百度统计
-baidu_analytics: '965af438a7a468f9f2c46f418bfaedf66'
+baidu_analytics: '965af438a7a468f86f0d1ea53b68f936'
 
 math:
   engine: 'mathjax' # or 'katex'
   mathjax:
-    # src: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+    # src: custom_mathjax_source
     config:
+      # MathJax config
 
 plugins:
   hexo-math
@@ -118,6 +121,6 @@ feed:
   limi: 20
   hub:
   content:
-  content_limit: 10
+  content_limit: 140
   content_limit_delim: ' '
   order_by: -date
