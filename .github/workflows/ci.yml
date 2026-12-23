@@ -6,6 +6,9 @@ on:
     branches:
       - hexo
 
+permissions:
+  contents: write
+
 env:
   GIT_USER: leungyukshing
   GIT_EMAIL: jacky14.liang@gmail.com
@@ -16,28 +19,26 @@ jobs: # workflow
 
     steps:
       - name: Checkout # step 1
-        uses: actions/checkout@v2 # format: username/repoName
+        uses: actions/checkout@v4
 
       - name: Use Node.js@14.x
-        uses: actions/setup-node@v1 # install nodejs
+        uses: actions/setup-node@v4
         with:
           node-version: 14.x
 
-      - name: Install depndencies
+      - name: Install dependencies
         run: npm install
 
       - name: Set up environment
-        env: # set env
-          GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }} # token
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           sudo timedatectl set-timezone "America/New_York"
-          mkdir -p ~/.ssh
-          echo "$GITHUB_TOKEN" > ~/.ssh/id_rsa
-          chmod 600 ~/.ssh/id_rsa
-          ssh-keyscan github.com >> ~/.ssh/known_hosts
-          ssh-keyscan e.coding.net >> ~/.ssh/known_hosts
-          git config --global user.name $GIT_USER
-          git config --global user.email $GIT_EMAIL
+          git config --global credential.helper store
+          printf 'https://x-access-token:%s@github.com\n' "$GITHUB_TOKEN" >> ~/.git-credentials
+          chmod 600 ~/.git-credentials
+          git config --global user.name "$GIT_USER"
+          git config --global user.email "$GIT_EMAIL"
 
-      - name: Deploy # step 3 (deploy github and coding)
+      - name: Deploy
         run: npx hexo deploy -g
