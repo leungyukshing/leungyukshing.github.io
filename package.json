@@ -26,7 +26,7 @@
     "hexo-renderer-stylus": "^2.0.1",
     "hexo-server": "^2.0.0",
     "highlight.js": "^10.4.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "marked": "^18.4.2",
     "nth-check": "^2.0.1",
     "path-parse": "^1.0.7",
