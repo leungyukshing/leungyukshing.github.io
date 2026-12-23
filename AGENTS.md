@@ -29,12 +29,9 @@ This is a **Hexo 5.2.0** static personal blog (`leungyukshing.cn` / `https://leu
 
 ## Deployment & CI/CD
 
-Pushing to the `hexo` branch triggers `.github/workflows/ci.yml`:
-1. Checks out `hexo` (`actions/checkout@v4`)
-2. Sets up **Node.js 14.x** (`actions/setup-node@v4`) — local Node versions may be much newer and incompatible with Hexo 5.2.0 / OpenSSL 3
-3. Runs `npm install`
-4. Sets timezone to `America/New_York`, configures `~/.git-credentials` with the built-in `GITHUB_TOKEN` (`permissions: contents: write`), and sets git author info
-5. Runs `npx hexo deploy -g`, which builds `public/` and pushes via `hexo-deployer-git` over HTTPS to `master` on `https://github.com/leungyukshing/leungyukshing.github.io.git`
+Pull requests and pushes to `hexo` run `sh .github/scripts/ci-build.sh` in `.github/workflows/ci.yml`. The script starts a disposable **Node.js 14** Docker container, installs dependencies, and runs `npm run build` (`hexo clean && hexo generate --bail`). This keeps the validation environment consistent and avoids requiring Node.js or project dependencies on the host. AI tools should run the same script from any working directory to validate changes; Docker must be installed and running.
+
+Only a push to `hexo` proceeds to the separate deploy job. It configures the timezone and git credentials using the built-in `GITHUB_TOKEN` (`permissions: contents: write`), then runs `npx hexo deploy -g` to push via `hexo-deployer-git` over HTTPS to `master` on `https://github.com/leungyukshing/leungyukshing.github.io.git`. The build job uses read-only permissions, including for pull requests.
 
 The legacy Coding.net mirror and SSH deploy key setup have been removed. Do **not** run `npx hexo deploy` locally unless the user explicitly asks to deploy manually; pushing to `hexo` handles deployment. Never force-push to `hexo`.
 
@@ -50,8 +47,8 @@ npx hexo new post "<title>"
 # Local preview server
 npx hexo server
 
-# Clean cache and build static site into public/
-npx hexo clean && npx hexo generate
+# Run the same isolated build used by CI and AI tools
+sh .github/scripts/ci-build.sh
 ```
 
 ## Editing Conventions
@@ -96,4 +93,4 @@ Before finishing changes:
 1. Check `git status` / `git diff` to ensure `db.json`, `public/`, and unrelated posts/themes were not modified.
 2. For repo/config/theme/dependency/deployment changes: verify `README.md` (`## 更新日志`) has been updated.
 3. For new/edited posts: verify valid YAML front matter (`---` delimiters), `<!-- more -->` marker, LF line endings, and that every local `/images/...` and `/download/...` path exists under `source/`.
-4. If Node 14-compatible Hexo dependencies are installed, run `npx hexo generate` to confirm the build succeeds cleanly.
+4. Run `sh .github/scripts/ci-build.sh` to confirm the site generates successfully in the same Node.js 14 container used by CI.

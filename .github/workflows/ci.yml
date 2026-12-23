@@ -1,24 +1,37 @@
 name: Hexo CI/CD
 
-# trigger when push event happens on hexo branch
 on:
   push:
     branches:
       - hexo
+  pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
-env:
-  GIT_USER: leungyukshing
-  GIT_EMAIL: jacky14.liang@gmail.com
-
-jobs: # workflow
-  build-and-deploy:
-    runs-on: ubuntu-latest # run in virtual machine environment
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout # step 1
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build site in Node.js 14 container
+        run: sh .github/scripts/ci-build.sh
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/hexo'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GIT_USER: leungyukshing
+      GIT_EMAIL: jacky14.liang@gmail.com
+
+    steps:
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Use Node.js@14.x
