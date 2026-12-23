@@ -57,5 +57,6 @@ hexo.extend.helper.register('next_url', function(path, text, options = {}) {
     }
   }
 
-  return htmlTag(tag, attrs, decodeURI(text), false);
+  const decodedText = decodeURI(text.replace(/%(?![0-9a-f]{2})/gi, '%25'));
+  return htmlTag(tag, attrs, decodedText, false);
 });
