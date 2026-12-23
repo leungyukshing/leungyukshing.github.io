@@ -270,8 +270,8 @@ reward_settings:
   #comment: Donate comment here.
 
 reward:
-  wechatpay: /images/wechat_reward.png
-  alipay: /images/alipay_reward.png
+  wechatpay: /images/wechat_reward.jpg
+  alipay: /images/alipay_reward.jpg
   #paypal: /images/paypal.png
   #bitcoin: /images/bitcoin.png
 

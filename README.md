@@ -46,3 +46,11 @@
 ### 2021.12.11
 
 + 自动部署流水线切换成Github Action
+
+### 2026.12.23
+
++ 清理冗余文件与旧主题（`db.json`、`.travis.yml`、`themes/landscape`、`themes/next` 及 `themes/next-reloaded` 无用上游文件），并将 Google 验证文件迁移至 `source/`
++ GitHub Actions 部署改用内置 `GITHUB_TOKEN` 与 HTTPS，升级 Action 至 v4，并移除 Coding.net 镜像配置
++ 移除未使用依赖（`hexo-algolia`、`hexo-abbrlink`、`hexo-generator-search`、`hexo-generator-seo-friendly-sitemap`、`hexo-inject`、`underscore`、`grunt`、`node`、`npm`）及 `_config.yml` 中未使用的 `algolia`/`plugins` 配置
++ 清理未被引用的图片、PDF 及 `favicon1.ico`，修复打赏二维码图片后缀为 `.jpg`
++ 新增 `AGENTS.md` 与 `.agents/skills/write-post/SKILL.md` 以辅助 AI 协作
