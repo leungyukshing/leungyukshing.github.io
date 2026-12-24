@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Leungyukshing</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://leungyukshing.github.io/</id>
+  <link href="https://leungyukshing.github.io/" rel="alternate"/>
+  <link href="https://leungyukshing.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Leungyukshing</rights>
+  <subtitle>A magic place for coding</subtitle>
+  <title>Halo</title>
+  <updated>2026-12-24T18:19:56.610Z</updated>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/Cookiecutter.html</id>
+    <link href="https://leungyukshing.github.io/archives/Cookiecutter.html"/>
+    <published>2023-07-01T03:38:23.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Cookiecutter"><a href="#Cookiecutter" class="headerlink" title="Cookiecutter"></a>Cookiecutter</h1><p>Cookiecutter is a command-line tool used to create structured projects from a template. It’s a widely-used tool in the industry and it also support engineers to customize their own templates and share with others. In this post, I would like to.share some basic information about cookiecutter.</p>]]>
+    </summary>
+    <title>Cookiecutter</title>
+    <updated>2026-12-24T18:19:56.610Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/Docker-tty.html</id>
+    <link href="https://leungyukshing.github.io/archives/Docker-tty.html"/>
+    <published>2023-06-25T04:39:18.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="What-is-“tty”-in-Docker"><a href="#What-is-“tty”-in-Docker" class="headerlink" title="What is “tty” in Docker"></a>What is “tty” in Docker</h1><p>Many <code>docker-compose.yml</code> files will contain a line <code>tty:true</code>. A lot of engineers only copy this line when they create a new one but few of them actually know what it is for. Why do we need to write it down in our service? Do we really need it? In this post, I’ll explain why we use it and how can we use it.</p>]]>
+    </summary>
+    <title>Docker TTY</title>
+    <updated>2026-12-24T18:19:56.611Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/SoccerLive-Release.html</id>
+    <link href="https://leungyukshing.github.io/archives/SoccerLive-Release.html"/>
+    <published>2023-06-08T01:09:13.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="SoccerLive-Release"><a href="#SoccerLive-Release" class="headerlink" title="SoccerLive Release"></a>SoccerLive Release</h1><p>Hey]]>
+    </summary>
+    <title>SoccerLive Release</title>
+    <updated>2026-12-24T18:19:56.633Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/Github-Update-RSA-Key.html</id>
+    <link href="https://leungyukshing.github.io/archives/Github-Update-RSA-Key.html"/>
+    <published>2023-05-16T00:38:23.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Introduction"><a href="#Introduction" class="headerlink" title="Introduction"></a>Introduction</h1><p>Hey, it’s been a long time since my last post. It’s been a difficult time for me in the past few months and I’m very happy to return to update my blog! Let’s start with a news about Github!</p>]]>
+    </summary>
+    <title>Github Updates RSA Key</title>
+    <updated>2026-12-24T18:19:56.611Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/eBPF.html</id>
+    <link href="https://leungyukshing.github.io/archives/eBPF.html"/>
+    <published>2022-06-18T22:47:36.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Introduction"><a href="#Introduction" class="headerlink" title="Introduction"></a>Introduction</h1><p><a href="https://ebpf.io/">eBPF</a> (<strong>e</strong>xternal <strong>B</strong>erkerly <strong>P</strong>acket <strong>F</strong>ilter) is a technology originated in the Linux kernel that can run sandboxed programs in the OS kernel. It provides users with the ability to ingest user-defined program into the OS kernel without modifying the kernel code.</p>
+<p>In this post, I will share some basics about eBPF and write a simple eBPF program.</p>]]>
+    </summary>
+    <title>Introduction on eBPF</title>
+    <updated>2026-12-24T18:19:56.634Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88519%EF%BC%89--%202174.%20Remove%20All%20Ones%20With%20Row%20and%20Column%20Flips%20II.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88519%EF%BC%89--%202174.%20Remove%20All%20Ones%20With%20Row%20and%20Column%20Flips%20II.html"/>
+    <published>2022-04-13T20:01:23.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>You are given a <strong>0-indexed</strong> <code>m x n</code> <strong>binary</strong> matrix <code>grid</code>.</p>
+<p>In one operation, you can choose any <code>i</code> and <code>j</code> that meet the following conditions:</p>
+<ul>
+<li><code>0 &lt;= i &lt; m</code></li>
+<li><code>0 &lt;= j &lt; n</code></li>
+<li><code>grid[i][j] == 1</code></li>
+</ul>
+<p>and change the values of <strong>all</strong> cells in row <code>i</code> and column <code>j</code> to zero.</p>
+<p>Return <em>the <strong>minimum</strong> number of operations needed to remove all</em> <code>1</code><em>‘s from</em> <code>grid</code><em>.</em></p>]]>
+    </summary>
+    <title>LeetCode解题报告（519）-- 2174. Remove All Ones With Row and Column Flips II</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88518%EF%BC%89--%202128.%20Remove%20All%20Ones%20With%20Row%20and%20Column%20Flips.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88518%EF%BC%89--%202128.%20Remove%20All%20Ones%20With%20Row%20and%20Column%20Flips.html"/>
+    <published>2022-04-13T19:48:15.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>You are given an <code>m x n</code> binary matrix <code>grid</code>.</p>
+<p>In one operation, you can choose <strong>any</strong> row or column and flip each value in that row or column (i.e., changing all <code>0</code>‘s to <code>1</code>‘s, and all <code>1</code>‘s to <code>0</code>‘s).</p>
+<p>Return <code>true</code> <em>if it is possible to remove all</em> <code>1</code><em>‘s from</em> <code>grid</code> using <strong>any</strong> number of operations or <code>false</code> otherwise.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（518）-- 2128. Remove All Ones With Row and Column Flips</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88517%EF%BC%89--%201381.%20Design%20a%20Stack%20With%20Increment%20Operation.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88517%EF%BC%89--%201381.%20Design%20a%20Stack%20With%20Increment%20Operation.html"/>
+    <published>2022-04-13T15:40:42.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Design a stack which supports the following operations.</p>
+<p>Implement the <code>CustomStack</code> class:</p>
+<ul>
+<li><code>CustomStack(int maxSize)</code> Initializes the object with <code>maxSize</code> which is the maximum number of elements in the stack or do nothing if the stack reached the <code>maxSize</code>.</li>
+<li><code>void push(int x)</code> Adds <code>x</code> to the top of the stack if the stack hasn’t reached the <code>maxSize</code>.</li>
+<li><code>int pop()</code> Pops and returns the top of stack or <strong>-1</strong> if the stack is empty.</li>
+<li><code>void inc(int k, int val)</code> Increments the bottom <code>k</code> elements of the stack by <code>val</code>. If there are less than <code>k</code> elements in the stack, just increment all the elements in the stack.</li>
+</ul>]]>
+    </summary>
+    <title>LeetCode解题报告（517）-- 1381. Design a Stack With Increment Operation</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/Painter-Problem.html</id>
+    <link href="https://leungyukshing.github.io/archives/Painter-Problem.html"/>
+    <published>2022-04-12T03:43:18.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>&amp;emsp;&amp;emsp;小红遇到了一名粉刷匠。这名粉刷匠有三种颜料，分别是红、黄、蓝。为了方便， 这三种颜料分别命名为 A，B，C。</p>
+<p>&amp;emsp;&amp;emsp;现在，粉刷匠正在粉刷一面长度为3n 的墙壁。粉刷完之后，三种颜料的数目都相同。由于小红一不小心踢到了颜料桶，使得这面墙的每个地方都被染上了三种颜料中的其中一种，这很让粉刷匠头疼。</p>
+<p>&amp;emsp;&amp;emsp;粉刷匠每次可以选择一段连续的墙壁进行粉刷，即全部粉刷上同一种颜色（A,B,C 三种中的其中一种）。粉刷匠想知道，他最少需要多少次粉刷才能使得三种颜料的数目都相同？</p>]]>
+    </summary>
+    <title>小红与粉刷匠</title>
+    <updated>2026-12-24T18:19:56.632Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88516%EF%BC%89--%20900.%20RLE%20Iterator.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88516%EF%BC%89--%20900.%20RLE%20Iterator.html"/>
+    <published>2022-01-14T04:30:13.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>We can use run-length encoding (i.e., <strong>RLE</strong>) to encode a sequence of integers. In a run-length encoded array of even length <code>encoding</code> (<strong>0-indexed</strong>), for all even <code>i</code>, <code>encoding[i]</code> tells us the number of times that the non-negative integer value <code>encoding[i + 1]</code> is repeated in the sequence.</p>
+<ul>
+<li>For example, the sequence <code>arr = [8,8,8,5,5]</code> can be encoded to be <code>encoding = [3,8,2,5]</code>. <code>encoding = [3,8,0,9,2,5]</code> and <code>encoding = [2,8,1,8,2,5]</code> are also valid <strong>RLE</strong> of <code>arr</code>.</li>
+</ul>
+<p>Given a run-length encoded array, design an iterator that iterates through it.</p>
+<p>Implement the <code>RLEIterator</code> class:</p>
+<ul>
+<li><code>RLEIterator(int[] encoded)</code> Initializes the object with the encoded array <code>encoded</code>.</li>
+<li><code>int next(int n)</code> Exhausts the next <code>n</code> elements and returns the last element exhausted in this way. If there is no element left to exhaust, return <code>-1</code> instead.</li>
+</ul>]]>
+    </summary>
+    <title>LeetCode解题报告（516）-- 900. RLE Iterator</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88515%EF%BC%89--%201586.%20Binary%20Search%20Tree%20Iterator%20II.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88515%EF%BC%89--%201586.%20Binary%20Search%20Tree%20Iterator%20II.html"/>
+    <published>2022-01-14T04:15:34.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Implement the <code>BSTIterator</code> class that represents an iterator over the <strong><a href="https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)">in-order traversal</a></strong> of a binary search tree (BST):</p>
+<ul>
+<li><code>BSTIterator(TreeNode root)</code> Initializes an object of the <code>BSTIterator</code> class. The <code>root</code> of the BST is given as part of the constructor. The pointer should be initialized to a non-existent number smaller than any element in the BST.</li>
+<li><code>boolean hasNext()</code> Returns <code>true</code> if there exists a number in the traversal to the right of the pointer, otherwise returns <code>false</code>.</li>
+<li><code>int next()</code> Moves the pointer to the right, then returns the number at the pointer.</li>
+<li><code>boolean hasPrev()</code> Returns <code>true</code> if there exists a number in the traversal to the left of the pointer, otherwise returns <code>false</code>.</li>
+<li><code>int prev()</code> Moves the pointer to the left, then returns the number at the pointer.</li>
+</ul>
+<p>Notice that by initializing the pointer to a non-existent smallest number, the first call to <code>next()</code> will return the smallest element in the BST.</p>
+<p>You may assume that <code>next()</code> and <code>prev()</code> calls will always be valid. That is, there will be at least a next&#x2F;previous number in the in-order traversal when <code>next()</code>&#x2F;<code>prev()</code> is called.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（515）-- 1586. Binary Search Tree Iterator II</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88514%EF%BC%89--%20173.%20Binary%20Search%20Tree%20Iterator.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88514%EF%BC%89--%20173.%20Binary%20Search%20Tree%20Iterator.html"/>
+    <published>2022-01-13T03:54:38.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Implement the <code>BSTIterator</code> class that represents an iterator over the <strong><a href="https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)">in-order traversal</a></strong> of a binary search tree (BST):</p>
+<ul>
+<li><code>BSTIterator(TreeNode root)</code> Initializes an object of the <code>BSTIterator</code> class. The <code>root</code> of the BST is given as part of the constructor. The pointer should be initialized to a non-existent number smaller than any element in the BST.</li>
+<li><code>boolean hasNext()</code> Returns <code>true</code> if there exists a number in the traversal to the right of the pointer, otherwise returns <code>false</code>.</li>
+<li><code>int next()</code> Moves the pointer to the right, then returns the number at the pointer.</li>
+</ul>
+<p>Notice that by initializing the pointer to a non-existent smallest number, the first call to <code>next()</code> will return the smallest element in the BST.</p>
+<p>You may assume that <code>next()</code> calls will always be valid. That is, there will be at least a next number in the in-order traversal when <code>next()</code> is called.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（514）-- 173. Binary Search Tree Iterator</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88513%EF%BC%89--%201360.%20Number%20of%20Days%20Between%20Two%20Dates.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88513%EF%BC%89--%201360.%20Number%20of%20Days%20Between%20Two%20Dates.html"/>
+    <published>2022-01-13T03:31:24.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Write a program to count the number of days between two dates.</p>
+<p>The two dates are given as strings, their format is <code>YYYY-MM-DD</code> as shown in the examples.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（513）-- 1360. Number of Days Between Two Dates</title>
+    <updated>2026-12-24T18:19:56.629Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88512%EF%BC%89--%201154.%20Day%20of%20the%20Year.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88512%EF%BC%89--%201154.%20Day%20of%20the%20Year.html"/>
+    <published>2022-01-13T03:23:05.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Given a string <code>date</code> representing a <a href="https://en.wikipedia.org/wiki/Gregorian_calendar">Gregorian calendar</a> date formatted as <code>YYYY-MM-DD</code>, return <em>the day number of the year</em>.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（512）-- 1154. Day of the Year</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88511%EF%BC%89--%20749.%20Contain%20Virus.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88511%EF%BC%89--%20749.%20Contain%20Virus.html"/>
+    <published>2022-01-13T01:57:16.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>A virus is spreading rapidly, and your task is to quarantine the infected area by installing walls.</p>
+<p>The world is modeled as an <code>m x n</code> binary grid <code>isInfected</code>, where <code>isInfected[i][j] == 0</code> represents uninfected cells, and <code>isInfected[i][j] == 1</code> represents cells contaminated with the virus. A wall (and only one wall) can be installed between any two <strong>4-directionally</strong> adjacent cells, on the shared boundary.</p>
+<p>Every night, the virus spreads to all neighboring cells in all four directions unless blocked by a wall. Resources are limited. Each day, you can install walls around only one region (i.e., the affected area (continuous block of infected cells) that threatens the most uninfected cells the following night). There <strong>will never be a tie</strong>.</p>
+<p>Return <em>the number of walls used to quarantine all the infected regions</em>. If the world will become fully infected, return the number of walls used.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（511）-- 749. Contain Virus</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88510%EF%BC%89--%201778.%20Shortest%20Path%20in%20a%20Hidden%20Grid.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88510%EF%BC%89--%201778.%20Shortest%20Path%20in%20a%20Hidden%20Grid.html"/>
+    <published>2022-01-12T05:32:47.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>This is an <strong>interactive problem</strong>.</p>
+<p>There is a robot in a hidden grid, and you are trying to get it from its starting cell to the target cell in this grid. The grid is of size <code>m x n</code>, and each cell in the grid is either empty or blocked. It is <strong>guaranteed</strong> that the starting cell and the target cell are different, and neither of them is blocked.</p>
+<p>You want to find the minimum distance to the target cell. However, you <strong>do not know</strong> the grid’s dimensions, the starting cell, nor the target cell. You are only allowed to ask queries to the <code>GridMaster</code> object.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（510）-- 1778. Shortest Path in a Hidden Grid</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88509%EF%BC%89--%201810.%20Minimum%20Path%20Cost%20in%20a%20Hidden%20Grid.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88509%EF%BC%89--%201810.%20Minimum%20Path%20Cost%20in%20a%20Hidden%20Grid.html"/>
+    <published>2022-01-11T03:55:12.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>This is an <strong>interactive problem</strong>.</p>
+<p>There is a robot in a hidden grid, and you are trying to get it from its starting cell to the target cell in this grid. The grid is of size <code>m x n</code>, and each cell in the grid is either empty or blocked. It is <strong>guaranteed</strong> that the starting cell and the target cell are different, and neither of them is blocked.</p>
+<p>Each cell has a <strong>cost</strong> that you need to pay each time you <strong>move</strong> to the cell. The starting cell’s cost is <strong>not</strong> applied before the robot moves.</p>
+<p>You want to find the minimum total cost to move the robot to the target cell. However, you <strong>do not know</strong> the grid’s dimensions, the starting cell, nor the target cell. You are only allowed to ask queries to the <code>GridMaster</code> object.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（509）-- 1810. Minimum Path Cost in a Hidden Grid</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88508%EF%BC%89--%201966.%20Binary%20Searchable%20Numbers%20in%20an%20Unsorted%20Array.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88508%EF%BC%89--%201966.%20Binary%20Searchable%20Numbers%20in%20an%20Unsorted%20Array.html"/>
+    <published>2022-01-11T03:39:36.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Consider a function that implements an algorithm <strong>similar</strong> to <a href="https://leetcode.com/explore/learn/card/binary-search/">Binary Search</a>. The function has two input parameters: <code>sequence</code> is a sequence of integers, and <code>target</code> is an integer value. The purpose of the function is to find if the <code>target</code> exists in the <code>sequence</code>.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（508）-- 1966. Binary Searchable Numbers in an Unsorted Array</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88507%EF%BC%89--%20643.%20Maximum%20Average%20Subarray%20I.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88507%EF%BC%89--%20643.%20Maximum%20Average%20Subarray%20I.html"/>
+    <published>2022-01-11T03:28:13.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>You are given an integer array <code>nums</code> consisting of <code>n</code> elements, and an integer <code>k</code>.</p>
+<p>Find a contiguous subarray whose <strong>length is equal to</strong> <code>k</code> that has the maximum average value and return <em>this value</em>. Any answer with a calculation error less than <code>10-5</code> will be accepted.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（507）-- 643. Maximum Average Subarray I</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Leungyukshing</name>
+    </author>
+    <id>https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88506%EF%BC%89--%20888.%20Fair%20Candy%20Swap.html</id>
+    <link href="https://leungyukshing.github.io/archives/LeetCode%E8%A7%A3%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%88506%EF%BC%89--%20888.%20Fair%20Candy%20Swap.html"/>
+    <published>2022-01-11T03:19:23.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Problem"><a href="#Problem" class="headerlink" title="Problem"></a>Problem</h2><p>Alice and Bob have a different total number of candies. You are given two integer arrays <code>aliceSizes</code> and <code>bobSizes</code> where <code>aliceSizes[i]</code> is the number of candies of the <code>ith</code> box of candy that Alice has and <code>bobSizes[j]</code> is the number of candies of the <code>jth</code> box of candy that Bob has.</p>
+<p>Since they are friends, they would like to exchange one candy box each so that after the exchange, they both have the same total amount of candy. The total amount of candy a person has is the sum of the number of candies in each box they have.</p>
+<p>Return a<em>n integer array</em> <code>answer</code> <em>where</em> <code>answer[0]</code> <em>is the number of candies in the box that Alice must exchange, and</em> <code>answer[1]</code> <em>is the number of candies in the box that Bob must exchange</em>. If there are multiple answers, you may <strong>return any</strong> one of them. It is guaranteed that at least one answer exists.</p>]]>
+    </summary>
+    <title>LeetCode解题报告（506）-- 888. Fair Candy Swap</title>
+    <updated>2026-12-24T18:19:56.628Z</updated>
+  </entry>
+</feed>
