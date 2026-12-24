@@ -55,3 +55,7 @@
 + 清理未被引用的图片、PDF 及 `favicon1.ico`，修复打赏二维码图片后缀为 `.jpg`
 + 新增 `AGENTS.md` 与 `.agents/skills/write-post/SKILL.md` 以辅助 AI 协作
 + 新增 Docker 容器化构建脚本 `.github/scripts/ci-build.sh` 与严格生成检查，并在 Pull Request 和 `hexo` 分支推送时验证；修复标题含未编码 `%` 时首页渲染失败；部署仅在构建通过后的 `hexo` 推送中执行
+
+### 2026.12.24
+
++ 使用 Git 历史记录每篇文章的最后更新时间，并在文章页面同时显示创建时间和最后更新时间

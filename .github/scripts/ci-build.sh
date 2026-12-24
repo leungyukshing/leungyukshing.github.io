@@ -11,7 +11,6 @@ docker run --rm --init \
     set -eu
     mkdir workspace
     tar -C /source \
-      --exclude=./.git \
       --exclude=./node_modules \
       --exclude=./public \
       --exclude=./db.json \
