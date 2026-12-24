@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "glob-parent": "^5.1.2",
-    "hexo": "^5.2.0",
+    "hexo": "^7.2.0",
     "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^1.0.0",
     "hexo-generator-category": "^1.0.0",
