@@ -63,7 +63,7 @@
             </span>
           {%- endif %}
 
-          {%- if theme.post_meta.updated_at.enable and datetime_diff %}
+          {%- if theme.post_meta.updated_at.enable %}
             {%- set display_updated = not theme.post_meta.updated_at.another_day or theme.post_meta.updated_at.another_day and date_diff %}
 
             {%- if display_updated or not theme.post_meta.created_at %}
