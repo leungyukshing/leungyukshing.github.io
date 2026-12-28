@@ -23,7 +23,7 @@
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^5.0.0",
     "hexo-renderer-stylus": "^2.0.1",
-    "hexo-server": "^2.0.0",
+    "hexo-server": "^3.0.0",
     "highlight.js": "^10.4.1",
     "lodash": "^4.18.1",
     "marked": "^18.4.2",
