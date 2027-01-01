@@ -6,7 +6,7 @@ repo_root=$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)
 docker run --rm --init \
   --volume "$repo_root:/source:ro" \
   --workdir /tmp \
-  node:14-bullseye \
+  node:22-bullseye \
   sh -c '
     set -eu
     mkdir workspace
